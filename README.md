@@ -2,11 +2,11 @@
 
 ### A budding Python developer
 
-- 🔭 I'm currently working on **Nothing in the moment**
+- 🔭 I'm currently working on **nothing at the moment**
 
 - 🌱 I'm currently learning **JS and django**
 
-- 👯 I'm looking to collaborate on **Open source projects**
+- 👯 I'm looking to collaborate on **open source projects**
 
 <h3 align="center">Connect with me:</h3>
 <p align="center">
